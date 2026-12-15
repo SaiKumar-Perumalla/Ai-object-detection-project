@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights (downloaded automatically by Ultralytics on first run)
+*.pt
+
+# Outputs
+runs/
+output.jpg
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+
+
+
+
+
+
+
+
+
+
+
