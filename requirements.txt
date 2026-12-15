@@ -1,1 +1,5 @@
-ultralyticsopencv-python-headlessmatplotlibstreamlitpillow
+ultralytics
+opencv-python-headless
+matplotlib
+streamlit
+pillow
