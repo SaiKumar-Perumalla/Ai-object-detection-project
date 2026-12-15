@@ -64,6 +64,11 @@ Replace `dog.jpg` with the path to your own image. To also save the annotated re
 
 `app.py` is a Streamlit web demo: upload a JPG or PNG image and YOLOv8 detects objects, showing the original and annotated images side by side with labels and confidence scores. Run it locally with:
 
+## Live demo
+
+Try the hosted Streamlit demo (image upload): https://sai-ai-object-detection.streamlit.app/
+
+
 ```bash
 streamlit run app.py
 ```
