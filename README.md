@@ -60,6 +60,16 @@ python image_detection.py dog.jpg
 
 Replace `dog.jpg` with the path to your own image. To also save the annotated result:
 
+## Web demo (Streamlit)
+
+`app.py` is a Streamlit web demo: upload a JPG or PNG image and YOLOv8 detects objects, showing the original and annotated images side by side with labels and confidence scores. Run it locally with:
+
+```bash
+streamlit run app.py
+```
+
+The hosted demo is upload-based. Real-time webcam detection (`realtime_detection.py`) runs locally only. Note: `requirements.txt` uses `opencv-python-headless` for cloud hosting; for the local webcam window, install `opencv-python` instead.
+
 ```bash
 python image_detection.py path/to/image.jpg --output output.jpg
 ```
